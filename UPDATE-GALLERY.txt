@@ -1,0 +1,33 @@
+VAISHNAVI CLASSES - UPDATE YOUR GALLERY (NO FIREBASE REQUIRED)
+
+You only need the website folder and a text editor. The gallery is controlled by gallery-data.js.
+
+ADD PHOTOS
+1. Put your JPG, PNG or WebP image files inside: assets/photos/
+2. Open gallery-data.js.
+3. Add one entry inside CLASS_PHOTOS, for example:
+   { src: "assets/photos/classroom-1.jpg", caption: "Classroom learning" },
+4. Save the file and refresh the website.
+
+ADD VIDEOS
+1. Put MP4 or WebM videos inside: assets/videos/
+2. Add an entry inside CLASS_VIDEOS, for example:
+   { src: "assets/videos/activity-1.mp4", title: "Science activity" },
+3. Save and refresh. Visitors can play videos using the built-in controls.
+
+ADD TESTIMONIALS
+Add entries inside CLASS_TESTIMONIALS, for example:
+   { name: "Parent of a student", role: "Parent feedback", quote: "The classes have helped my child build confidence." },
+Use only feedback you have permission to publish.
+
+REMOVE OR CHANGE CONTENT
+Delete or edit the matching entry in gallery-data.js. To replace a photo/video, replace the file in its folder and keep the same filename, or update the path in gallery-data.js.
+
+IMPORTANT
+- Keep filenames simple (letters, numbers, hyphens); avoid special characters.
+- Use relative paths and forward slashes exactly as shown.
+- Large videos take longer to load. Compress videos before adding them.
+- If publishing student photos/videos, obtain parent/guardian consent first. Avoid displaying student phone numbers, addresses, school IDs or other private details.
+- This version does not upload files through a dashboard. You update the website folder and then upload/deploy the changed files to your hosting provider (for example GitHub Pages).
+- Update the WhatsApp number in script.js (replace 91XXXXXXXXXX) before using enquiry buttons.
+- Update the address, contact number, timings, courses and other sample text in index.html.
